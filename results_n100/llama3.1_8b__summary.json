@@ -1,0 +1,28 @@
+{
+  "model": "llama3.1:8b",
+  "chance": 0.5,
+  "seed": 42,
+  "results": {
+    "direct": {
+      "accuracy": 0.51,
+      "correct": 51,
+      "unparsed": 0,
+      "n": 100,
+      "total_seconds": 333
+    },
+    "cot": {
+      "accuracy": 0.58,
+      "correct": 58,
+      "unparsed": 0,
+      "n": 100,
+      "total_seconds": 1529
+    },
+    "detective": {
+      "accuracy": 0.63,
+      "correct": 63,
+      "unparsed": 2,
+      "n": 100,
+      "total_seconds": 3067
+    }
+  }
+}

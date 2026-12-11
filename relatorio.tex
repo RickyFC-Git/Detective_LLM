@@ -1,0 +1,48 @@
+% Esqueleto genérico. Adapta ao Template TeX fornecido pelo docente
+% (copia o conteúdo das secções para esse template).
+\documentclass[10pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[portuguese]{babel}
+\usepackage{graphicx,booktabs,hyperref}
+\usepackage[margin=2.2cm]{geometry}
+
+\title{LLM Detective: Avaliação de Modelos de Linguagem na Resolução de Casos de Mistério}
+\author{Nome do Estudante \\ Universidade da Beira Interior}
+\date{Dezembro de 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Resumo em 150--200 palavras: problema, método, principais resultados.
+\end{abstract}
+
+\section{Introdução}
+Motivação, pergunta de investigação e contribuições.
+
+\section{Trabalho Relacionado}
+True Detective~\cite{del2023true}, MuSR, DetectBench, WhoDunit.
+
+\section{Dados e Recursos}
+Descrever \textbf{todos} os datasets, modelos, bibliotecas e hardware usados.
+
+\section{Metodologia}
+Pipeline, formato dos casos, estratégias de prompting (\texttt{direct}, \texttt{cot}, \texttt{detective}), métrica.
+
+\section{Experiências e Resultados}
+% \begin{table}[h] \centering
+% \begin{tabular}{lccc} \toprule
+% Modelo & direct & cot & detective \\ \midrule
+% ... \\ \bottomrule \end{tabular} \end{table}
+
+\section{Análise de Erros e Discussão}
+Tipos de erro (ignora álibi, alucina pistas, falha de formato, \dots).
+
+\section{Conclusões e Limitações}
+
+\begin{thebibliography}{9}
+\bibitem{del2023true} M.~Del and M.~Fishel. True Detective: A Deep Abductive Reasoning Benchmark Undoable for GPT-3 and Challenging for GPT-4. In \textit{*SEM 2023}, pp.~314--322. ACL, 2023.
+\end{thebibliography}
+
+\end{document}
