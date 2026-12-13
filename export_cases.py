@@ -3,9 +3,6 @@
 
 Uso:
   python export_cases.py          # 100 casos
-  python export_cases.py 30       # so 30
-
-Antes de incluir este ficheiro no zip, confirma a licenca do MuSR.
 """
 import os
 import random

@@ -11,8 +11,6 @@ sem gastar tokens e como baseline de acaso).
 import os
 import random
 import time
-from dotenv import load_dotenv
-load_dotenv()
 
 class LLM:
     def __init__(self, model, base_url=None, api_key=None, temperature=0.0,

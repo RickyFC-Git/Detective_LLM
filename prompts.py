@@ -2,7 +2,7 @@
 
 direct    : responde logo (baseline).
 cot       : chain-of-thought zero-shot ("pensa passo a passo").
-detective : duas fases inspiradas no "Detective Reasoning" do DetectBench:
+detective : duas fases inspiradas na ideia de raciocínio de detetive:
             1) listar todas as pistas e depoimentos relevantes,
             2) procurar contradições/motivo/meios/oportunidade e só depois concluir.
 """

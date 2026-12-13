@@ -1,11 +1,11 @@
 """Corre as estratégias sobre um conjunto de casos e calcula a accuracy.
 
 Exemplos:
-  # teste pequeno (5 casos aleatórios do MuSR) só com o Gemini
-  python run_experiments.py --musr --limit 5 --config models.json --only gemini-3.5-flash-lite
+  # teste pequeno (5 casos aleatórios do MuSR) só com um modelo
+  python run_experiments.py --musr --limit 5 --config models.json --only gemma4:e2b
 
-  # todos os modelos do models.json, 30 casos
-  python run_experiments.py --musr --limit 30 --config models.json
+  # todos os modelos do models.json, 100 casos
+  python run_experiments.py --musr --limit 100 --config models.json
 
   # sem LLM (testa o pipeline)
   python run_experiments.py --data sample_cases.jsonl --model mock
